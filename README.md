@@ -2,6 +2,8 @@
 
 作用：对 Minecraft 存档的世界目录结构做**只读**全量体检，逐个区块检查四张高度图（`WORLD_SURFACE`、`OCEAN_FLOOR`、`MOTION_BLOCKING`、`MOTION_BLOCKING_NO_LEAVES`）是否存在、结构是否合法、数值是否与方块数据逐列一致，并按维度汇总输出。
 
+脚本由Deepseek编写。
+
 ---
 
 ## 1. 运行环境
